@@ -86,7 +86,6 @@ class Adapters {
       // this.bchjs = this.wallet.bchjs
 
       console.log(`Wallet address: ${this.wallet.bchWallet.walletInfo.address}`)
-      console.log(`Wallet mnemonic: ${this.wallet.bchWallet.walletInfo.mnemonic}`)
       console.log(`Wallet WIF: ${this.wallet.bchWallet.walletInfo.privateKey}`)
 
       this.bch = new BCHAdapter({ wallet: this.wallet.bchWallet })
